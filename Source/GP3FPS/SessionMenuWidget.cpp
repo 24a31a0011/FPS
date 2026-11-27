@@ -12,11 +12,7 @@ bool USessionMenuWidget::CreateRoom(FString RoomName)
 {
     RoomName.TrimStartAndEndInline();
 
-<<<<<<< HEAD
-    if (!GetGameInstance())
-=======
     if(!GetGameInstance())
->>>>>>> 作成した部屋へのレジューム機能追加 チームIDの設定 PlayerStateの追加とキャラクターの武器取得準備 DefaultEngine.zip 更新
     {
         return false;
     }
